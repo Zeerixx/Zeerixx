@@ -1,7 +1,6 @@
 
 ### 💫 About Me
 - 🎮 Currently exploring **Game Development**  
-- 💻 Passionate about **Web Development** with Laravel & PHP  
 - 🎨 Interested in **3D Modelling**  
 
 ---
