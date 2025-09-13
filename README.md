@@ -32,7 +32,6 @@
 
 **Game Dev**  
 ![Godot](https://img.shields.io/badge/Godot-%23478CBF.svg?style=flat-square&logo=godot-engine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=flat-square&logo=unity&logoColor=white)
 ![Itch.io](https://img.shields.io/badge/Itch.io-%23FF0B34.svg?style=flat-square&logo=Itch.io&logoColor=white)
 ![Steam](https://img.shields.io/badge/Steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white)
 
