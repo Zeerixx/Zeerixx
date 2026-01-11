@@ -1,5 +1,5 @@
 
-### 💫 About Me
+### About Me
 - 🎮 Currently exploring **Game Development**  
 - 🎨 Interested in **3D Modelling**  
 
