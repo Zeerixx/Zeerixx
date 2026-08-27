@@ -1,6 +1,6 @@
 
 ### About Me
-- 🎮 Currently exploring **Game Development**    
+- Currently exploring **Game Development**    
 
 ---
 
