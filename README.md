@@ -1,15 +1,15 @@
 
-### About Me
+### Zikry (Qiu) | GT Student
 - Currently exploring **Game Development**    
 
 ---
 
-### 🌐 Connect with Me
+### Connect With Me
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/zeeqiuu_)  
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 **Languages & Frameworks**  
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
@@ -35,18 +35,3 @@
 ![Steam](https://img.shields.io/badge/Steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Zeerixx&theme=transparent&hide_border=true&show_icons=true)  
-![](https://nirzak-streak-stats.vercel.app/?user=Zeerixx&theme=transparent&hide_border=true)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeerixx&theme=transparent&hide_border=true&layout=compact)
-
----
-
-### 🏆 Achievements
-![](https://github-profile-trophy.vercel.app/?username=Zeerixx&theme=flat&no-frame=true&margin-w=8)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Zeerixx&icon=2&color=6)](https://visitcount.itsvg.in)
-
