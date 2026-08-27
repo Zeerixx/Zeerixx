@@ -1,29 +1,22 @@
-# Zikry (Qiu) | GT Student
+<h1 align="center">Zikry (Qiu) | GT Student</h1>
 
-Exploring on game development, web technology, and 3D modeling.
+<p align="center">
+  <b>Game Development | Web Technology | 3D Modeling</b><br>
+  <i>Exploring and building interactive experiences.</i>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/zeeqiuu_"><img src="https://img.shields.io/badge/INSTAGRAM-@ZEEQIUU__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
 ---
 
 ### Tech Stack
 
-**Languages & Frameworks**
-* Java / JavaScript / PHP / Laravel
-
-**Game Dev & 3D Tools**
-* Unity / Roblox Studio / Godot / Blender / Itch.io / Steam Direct
-
-**Databases & Servers**
-* MySQL / SQLite / Apache / Nginx
-
-**Tools & Design**
-* Git / GitHub / Figma / Canva
-
----
-
-### Featured Projects
-* **Deadline: Final Logout** — Horror game project built on Roblox (Lead/Idea & Dev).
-
----
-
-### Connect
-* **Instagram:** [@zeeqiuu_](https://instagram.com/zeeqiuu_)
+```text
+Languages:    Java, JavaScript, PHP
+Frameworks:   Laravel
+Game & 3D:    Unity, Roblox Studio, Godot, Blender, Itch.io, Steam Direct
+Databases:    MySQL, SQLite
+Servers:      Apache, Nginx
+Tools:        Git, GitHub, Figma, Canva
