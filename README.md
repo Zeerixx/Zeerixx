@@ -5,7 +5,7 @@ Exploring game development, web technology, and 3D modeling to build interactive
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 ```yaml
 Languages & Web : Java, JavaScript, PHP, Laravel
