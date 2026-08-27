@@ -1,22 +1,15 @@
-<h1 align="center">Zikry (Qiu) | GT Student</h1>
+# Zikry (Qiu)
+`GT Student` • `Game Dev & Software Engineer`
 
-<p align="center">
-  <b>Game Development | Web Technology | 3D Modeling</b><br>
-  <i>Exploring and building interactive experiences.</i>
-</p>
-
-<p align="center">
-  <a href="https://instagram.com/zeeqiuu_"><img src="https://img.shields.io/badge/INSTAGRAM-@ZEEQIUU__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-</p>
+Exploring game development, web technology, and 3D modeling to build interactive experiences.
 
 ---
 
-### Tech Stack
+### 💻 Tech Stack
 
-```text
-Languages:    Java, JavaScript, PHP
-Frameworks:   Laravel
-Game & 3D:    Unity, Roblox Studio, Godot, Blender, Itch.io, Steam Direct
-Databases:    MySQL, SQLite
-Servers:      Apache, Nginx
-Tools:        Git, GitHub, Figma, Canva
+```yaml
+Languages & Web : Java, JavaScript, PHP, Laravel
+Game Dev & 3D   : Unity, Roblox Studio, Godot, Blender
+Platform & Store: Itch.io, Steam Direct
+Database & Server: MySQL, SQLite, Apache, Nginx
+Tools & Design  : Git, GitHub, Figma, Canva
