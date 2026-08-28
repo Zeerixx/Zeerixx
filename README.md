@@ -1,4 +1,4 @@
-# Zikry (Qiu) | GT Student
+<h1 align="center" >Zikry (Qiu) | GT Student</h1>
 `Junior Game Dev & Software Engineer`
 
 Exploring game development, web technology, and 3D modeling to build interactive experiences.
