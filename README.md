@@ -1,7 +1,7 @@
 <h1 align="center" >Zikry (Qiu) | GT Student</h1>
 `Junior Game Dev & Software Engineer`
 
-Exploring game development, web technology, and 3D modeling to build interactive experiences.
+Exploring game development, web technology, and 3D modeling.
 
 [![Instagram](https://img.shields.io/badge/Instagram-@zeeqiuu__-black?style=flat-square&logo=instagram)](https://instagram.com/zeeqiuu_)
 
